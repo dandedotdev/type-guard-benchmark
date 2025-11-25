@@ -1,0 +1,11 @@
+{
+  "name": "type-guard-benchmark",
+  "version": "1.0.0",
+  "description": "A benchmark for type guards",
+  "main": "benchmark.ts",
+  "scripts": {},
+  "keywords": [],
+  "author": "dandedotdev",
+  "license": "ISC",
+  "type": "module"
+}
