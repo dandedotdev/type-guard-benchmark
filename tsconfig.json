@@ -3,6 +3,7 @@
   "compilerOptions": {
     "module": "nodenext",
     "target": "esnext",
+    "outDir": "./dist",
     "skipLibCheck": true,
     "esModuleInterop": true,
     "allowJs": true,
@@ -10,7 +11,12 @@
     "moduleDetection": "force",
     "isolatedModules": true,
     "strict": true,
-    "noUncheckedIndexedAccess": true
+    "noUncheckedIndexedAccess": true,
+    "plugins": [
+      {
+        "transform": "typia/lib/transform"
+      }
+    ]
   },
   "include": ["benchmark.ts"]
 }

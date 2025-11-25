@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "description": "A benchmark for type guards",
   "main": "benchmark.ts",
-  "scripts": {},
+  "scripts": {
+    "benchmark": "tsc && node dist/benchmark.js"
+  },
   "keywords": [],
   "author": "dandedotdev",
   "license": "ISC",
